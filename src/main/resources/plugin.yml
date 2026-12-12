@@ -1,0 +1,15 @@
+name: HavocFishingProtection
+version: 1.0.0
+main: dev.havoc.fishingprotection.HavocFishingProtection
+api-version: '1.21'
+author: Havoc
+description: AFK fishing protection for Paper 1.21.11
+commands:
+  hfp:
+    description: HavocFishingProtection administration command
+    usage: /hfp reload
+    permission: havocfishingprotection.admin
+permissions:
+  havocfishingprotection.admin:
+    description: Allows reloading the plugin
+    default: op
