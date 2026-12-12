@@ -1,0 +1,22 @@
+fishing:
+  afk-time-seconds: 300
+  inactive-grace-seconds: 12
+  movement-tolerance: 0.05
+
+protection:
+  full-damage-immunity: true
+
+messages:
+  afk-title: "<green>AFK PROTECTION"
+  afk-subtitle: "<white>You are now protected!"
+  lost-title: "<red>PROTECTION LOST"
+  lost-subtitle: "<white>You moved from your AFK position!"
+  progress-actionbar: "<yellow>Fishing AFK: <white><seconds>s<yellow>/<white><required>s"
+  protection-actionbar: "<green>Fishing protection is active."
+
+titles:
+  fade-in: 10
+  stay: 50
+  fade-out: 10
+
+debug: false
