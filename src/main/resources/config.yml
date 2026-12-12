@@ -1,7 +1,7 @@
 fishing:
   afk-time-seconds: 300
   inactive-grace-seconds: 12
-  movement-tolerance: 0.05
+  movement-tolerance: 0.0
 
 protection:
   full-damage-immunity: true
