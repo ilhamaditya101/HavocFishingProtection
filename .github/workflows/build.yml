@@ -1,9 +1,10 @@
 name: Build
 on:
   push:
-    branches: [ main, master ]
+    branches: [ main ]
   pull_request:
-    branches: [ main, master ]
+    branches: [ main ]
+  workflow_dispatch:
 
 jobs:
   build:
@@ -18,3 +19,10 @@ jobs:
           cache: maven
       - name: Build with Maven
         run: mvn --batch-mode clean package
+      - name: Upload plugin JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: HavocFishingProtection
+          path: target/HavocFishingProtection.jar
+          if-no-files-found: error
+          retention-days: 14
